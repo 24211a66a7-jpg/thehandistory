@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Online - The Handi Story</title>
+    <meta name="description"
+        content="Order delicious meals from The Handi Story through Swiggy or Zomato for convenient delivery to your doorstep.">
+    <meta name="keywords" content="food delivery, order online, Swiggy, Zomato, restaurant delivery">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body class="bg-light dark:bg-dark text-secondary dark:text-light antialiased">
+    <!-- Header & Navigation -->
+    <header class="bg-white dark:bg-dark shadow-sm sticky top-0 z-50">
+        <div class="container mx-auto py-4">
+            <nav class="flex items-center justify-between">
+                <!-- Logo and Brand Name -->
+                <a href="index.html" class="flex items-center">
+                    <div
+                        class="h-10 w-10 rounded-full overflow-hidden border-2 border-primary mr-3 flex-shrink-0 shadow-md">
+                        <img src="images/logo/logo.jpg" alt="The Handi Story Logo" class="h-full w-full object-cover">
+                    </div>
+                    <span class="font-display text-2xl font-bold text-primary">The<span
+                            class="text-secondary dark:text-light"> Handi Story</span></span>
+                </a>
+
+                <!-- Navigation Elements Container -->
+                <div class="flex items-center">
+                    <!-- Desktop Menu -->
+                    <div class="hidden md:flex space-x-6 mr-6">
+                        <a href="index.html" class="font-medium hover:text-primary transition-colors">Home</a>
+                        <a href="menu.html" class="font-medium hover:text-primary transition-colors">Menu</a>
+                        <a href="order-online.html" class="font-medium text-primary">Order Online</a>
+                        <a href="gallery.html" class="font-medium hover:text-primary transition-colors">Gallery</a>
+                        <a href="contact.html" class="font-medium hover:text-primary transition-colors">Contact</a>
+                    </div>
+
+                    <!-- Dark mode toggle -->
+                    <div class="mr-4">
+                        <button id="dark-mode-toggle"
+                            class="theme-toggle-btn w-10 h-10 rounded-full flex items-center justify-center focus:outline-none transition-all duration-500 overflow-hidden relative">
+                            <div class="sun-moon-container">
+                                <svg class="sun" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <circle cx="12" cy="12" r="5"></circle>
+                                    <line x1="12" y1="1" x2="12" y2="3"></line>
+                                    <line x1="12" y1="21" x2="12" y2="23"></line>
+                                    <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                                    <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                                    <line x1="1" y1="12" x2="3" y2="12"></line>
+                                    <line x1="21" y1="12" x2="23" y2="12"></line>
+                                    <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                                    <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                                </svg>
+                                <svg class="moon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                                </svg>
+                            </div>
+                        </button>
+                    </div>
+
+                    <!-- Mobile menu button -->
+                    <button id="mobile-menu-button" class="md:hidden flex items-center">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M4 6h16M4 12h16m-7 6h7"></path>
+                        </svg>
+                    </button>
+                </div>
+            </nav>
+
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="md:hidden hidden pt-4 pb-2">
+                <a href="index.html" class="block py-2 font-medium hover:text-primary transition-colors">Home</a>
+                <a href="menu.html" class="block py-2 font-medium hover:text-primary transition-colors">Menu</a>
+                <a href="order-online.html" class="block py-2 font-medium text-primary">Order Online</a>
+                <a href="gallery.html" class="block py-2 font-medium hover:text-primary transition-colors">Gallery</a>
+                <a href="contact.html" class="block py-2 font-medium hover:text-primary transition-colors">Contact</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Order Online Hero Section -->
+    <section class="relative py-16 md:py-24 bg-gray-50 dark:bg-gray-900 transition-colors duration-300">
+        <div class="container">
+            <div class="max-w-3xl mx-auto text-center animate-on-scroll">
+                <h1 class="font-display text-4xl md:text-5xl font-bold mb-4">Order Online</h1>
+                <p class="text-lg md:text-xl">Enjoy our delicious cuisine from the comfort of your home. Order through
+                    your preferred delivery platform.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Delivery Partners Section -->
+    <section class="py-16 md:py-24">
+        <div class="container">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 max-w-4xl mx-auto">
+                <!-- Swiggy -->
+                <div
+                    class="bg-white dark:bg-dark rounded-lg shadow-md overflow-hidden transition-transform duration-300 hover:shadow-lg hover:-translate-y-1 animate-on-scroll">
+                    <div
+                        class="h-40 bg-gradient-to-r from-orange-500 to-orange-600 flex items-center justify-center p-8">
+                        <img src="https://logos-marcas.com/wp-content/uploads/2020/11/Swiggy-Emblema.jpg"
+                            alt="Swiggy Logo" class="h-20 object-contain">
+                    </div>
+                    <div class="p-8 text-center">
+                        <h2 class="text-2xl font-bold mb-4">Order via Swiggy</h2>
+                        <p class="mb-6 text-gray-600 dark:text-gray-300">Fast delivery with real-time tracking. Enjoy
+                            exclusive offers and discounts when you order through Swiggy.</p>
+                        <a href="https://www.swiggy.com/direct/brand/583043?source=swiggy-direct&subSource=generic"
+                            target="_blank" rel="noopener noreferrer" class="btn-primary inline-flex items-center">
+                            <span>Order on Swiggy</span>
+                            <i class="fas fa-external-link-alt ml-2 text-sm"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Zomato -->
+                <div
+                    class="bg-white dark:bg-dark rounded-lg shadow-md overflow-hidden transition-transform duration-300 hover:shadow-lg hover:-translate-y-1 animate-on-scroll">
+                    <div class="h-40 bg-gradient-to-r from-red-500 to-red-600 flex items-center justify-center p-8">
+                        <img src="https://b.zmtcdn.com/web_assets/b40b97e677bc7b2ca77c58c61db266fe1603954218.png"
+                            alt="Zomato Logo" class="h-16 object-contain">
+                    </div>
+                    <div class="p-8 text-center">
+                        <h2 class="text-2xl font-bold mb-4">Order via Zomato</h2>
+                        <p class="mb-6 text-gray-600 dark:text-gray-300">Reliable delivery with multiple payment
+                            options. Get special deals and offers when you order through Zomato.</p>
+                        <a href="https://link.zomato.com/xqzv/rshare?id=9603587630563a57 " target="_blank"
+                            rel="noopener noreferrer" class="btn-primary inline-flex items-center">
+                            <span>Order on Zomato</span>
+                            <i class="fas fa-external-link-alt ml-2 text-sm"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Order Process -->
+    <section class="py-16 bg-gray-50 dark:bg-gray-900 transition-colors duration-300">
+        <div class="container">
+            <h2 class="section-title text-center mb-16">How It Works</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+                <div class="text-center animate-on-scroll">
+                    <div
+                        class="w-20 h-20 rounded-full bg-primary text-white flex items-center justify-center text-3xl mx-auto mb-6">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Choose Your Food</h3>
+                    <p>Browse our menu and select your favorite dishes. Customize according to your preferences.</p>
+                </div>
+                <div class="text-center animate-on-scroll">
+                    <div
+                        class="w-20 h-20 rounded-full bg-primary text-white flex items-center justify-center text-3xl mx-auto mb-6">
+                        <i class="fas fa-shopping-cart"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Place Your Order</h3>
+                    <p>Confirm your selection on Swiggy or Zomato, add delivery details, and choose your payment method.
+                    </p>
+                </div>
+                <div class="text-center animate-on-scroll">
+                    <div
+                        class="w-20 h-20 rounded-full bg-primary text-white flex items-center justify-center text-3xl mx-auto mb-6">
+                        <i class="fas fa-truck"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Fast Delivery</h3>
+                    <p>Track your order in real-time as our delivery partners bring your food fresh and hot to your
+                        doorstep.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="container">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="font-display text-2xl font-bold text-primary mb-4">The <span class="gold-accent">Handi
+                            Story</span></h3>
+                    <p class="mb-4">Experience the finest Indian cuisine with our exceptional dining experience.</p>
+                    <div class="flex space-x-4">
+                        <a href="https://www.instagram.com/thehandistory.co?igsh=Z25xcmJ3YzV6YTRo" target="_blank"
+                            rel="noopener noreferrer" class="text-white hover:text-primary transition-colors">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://www.swiggy.com/direct/brand/583043?source=swiggy-direct&subSource=generic"
+                            target="_blank" rel="noopener noreferrer"
+                            class="text-white hover:text-primary transition-colors">
+                            <span class="font-bold text-sm">Swiggy</span>
+                        </a>
+                        <a href="https://link.zomato.com/xqzv/rshare?id=9603587630563a57" target="_blank"
+                            rel="noopener noreferrer" class="text-white hover:text-primary transition-colors">
+                            <span class="font-bold text-sm">Zomato</span>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="hover:text-primary transition-colors">Home</a></li>
+                        <li><a href="menu.html" class="hover:text-primary transition-colors">Menu</a></li>
+                        <li><a href="order-online.html" class="hover:text-primary transition-colors">Order Online</a>
+                        </li>
+                        <li><a href="gallery.html" class="hover:text-primary transition-colors">Gallery</a></li>
+                        <li><a href="contact.html" class="hover:text-primary transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Contact Us</h4>
+                    <ul class="space-y-2">
+                        <li class="flex items-center">
+                            <i class="fas fa-map-marker-alt mr-2"></i>
+                            <span>RIMS Rd, Lalambung Makhong, Uripok, Imphal, Manipur - 795001</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-phone mr-2"></i>
+                            <span>+91 8118935984</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-envelope mr-2"></i>
+                            <span>thehandistory@gmail.com</span>
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Opening Hours</h4>
+                    <ul class="space-y-2">
+                        <li class="flex justify-between">
+                            <span>Monday - Friday</span>
+                            <span>11:00 AM - 10:00 PM</span>
+                        </li>
+                        <li class="flex justify-between">
+                            <span>Saturday - Sunday</span>
+                            <span>10:00 AM - 11:00 PM</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-10 pt-6 text-center text-sm">
+                <p>&copy; 2025 The Handi Story. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

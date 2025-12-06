@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Handi Story - Authentic Dining Experience</title>
+    <meta name="description"
+        content="Experience the finest Indian cuisine with our delectable menu. Dine in or order online from The Handi Story.">
+    <meta name="keywords" content="restaurant, Indian cuisine, fine dining, food delivery">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body class="bg-light dark:bg-dark text-secondary dark:text-light antialiased">
+    <!-- Header & Navigation -->
+    <header class="bg-white dark:bg-dark shadow-sm sticky top-0 z-50">
+        <div class="container mx-auto py-4">
+            <nav class="flex items-center justify-between">
+                <!-- Logo and Brand Name -->
+                <a href="index.html" class="flex items-center">
+                    <div
+                        class="h-10 w-10 rounded-full overflow-hidden border-2 border-primary mr-3 flex-shrink-0 shadow-md">
+                        <img src="images/logo/logo.jpg" alt="The Handi Story Logo" class="h-full w-full object-cover">
+                    </div>
+                    <span class="font-display text-2xl font-bold text-primary">The<span
+                            class="text-secondary dark:text-light"> Handi Story</span></span>
+                </a>
+
+                <!-- Navigation Elements Container -->
+                <div class="flex items-center">
+                    <!-- Desktop Menu -->
+                    <div class="hidden md:flex space-x-6 mr-6">
+                        <a href="index.html" class="font-medium text-primary">Home</a>
+                        <a href="menu.html" class="font-medium hover:text-primary transition-colors">Menu</a>
+                        <a href="order-online.html" class="font-medium hover:text-primary transition-colors">Order
+                            Online</a>
+                        <a href="gallery.html" class="font-medium hover:text-primary transition-colors">Gallery</a>
+                        <a href="contact.html" class="font-medium hover:text-primary transition-colors">Contact</a>
+                    </div>
+
+                    <!-- Dark mode toggle -->
+                    <div class="mr-4">
+                        <button id="dark-mode-toggle"
+                            class="theme-toggle-btn w-10 h-10 rounded-full flex items-center justify-center focus:outline-none transition-all duration-500 overflow-hidden relative">
+                            <div class="sun-moon-container">
+                                <svg class="sun" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <circle cx="12" cy="12" r="5"></circle>
+                                    <line x1="12" y1="1" x2="12" y2="3"></line>
+                                    <line x1="12" y1="21" x2="12" y2="23"></line>
+                                    <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                                    <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                                    <line x1="1" y1="12" x2="3" y2="12"></line>
+                                    <line x1="21" y1="12" x2="23" y2="12"></line>
+                                    <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                                    <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                                </svg>
+                                <svg class="moon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                                </svg>
+                            </div>
+                        </button>
+                    </div>
+
+                    <!-- Mobile menu button -->
+                    <button id="mobile-menu-button" class="md:hidden flex items-center">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M4 6h16M4 12h16m-7 6h7"></path>
+                        </svg>
+                    </button>
+                </div>
+            </nav>
+
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="md:hidden hidden pt-4 pb-2">
+                <a href="index.html" class="block py-2 font-medium text-primary">Home</a>
+                <a href="menu.html" class="block py-2 font-medium hover:text-primary transition-colors">Menu</a>
+                <a href="order-online.html" class="block py-2 font-medium hover:text-primary transition-colors">Order
+                    Online</a>
+                <a href="gallery.html" class="block py-2 font-medium hover:text-primary transition-colors">Gallery</a>
+                <a href="contact.html" class="block py-2 font-medium hover:text-primary transition-colors">Contact</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative h-screen max-h-[600px] overflow-hidden">
+        <div class="absolute inset-0 bg-black opacity-40 z-10"></div>
+        <img src="assets/logo.jpg" alt="Restaurant background"
+            class="absolute inset-0 w-full h-full object-cover object-center -z-10">
+        <div class="container relative z-20 flex items-center h-full text-white">
+            <div class="max-w-2xl animate-on-scroll">
+                <h1 class="font-display text-4xl md:text-6xl font-bold mb-4">Discover a World of Flavors</h1>
+                <p class="text-lg md:text-xl mb-8">Authentic cuisine with a modern twist. Experience our carefully
+                    crafted menu using only the freshest ingredients.</p>
+                <div class="flex flex-wrap gap-4">
+                    <a href="menu.html" class="btn-primary">View Our Menu</a>
+                    <a href="order-online.html" class="btn-secondary">Order Online</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section class="py-16 md:py-24">
+        <div class="container">
+            <div class="flex flex-col md:flex-row gap-12 items-center">
+                <div class="md:w-1/2 animate-on-scroll">
+                    <h2 class="section-title">Our Story</h2>
+                    <p class="mb-6">Welcome to The Handi Story, where passion meets culinary excellence. Founded in
+                        2023, our restaurant brings together the finest flavors from India to create an unforgettable
+                        dining experience.</p>
+                    <p class="mb-6">Our expert chefs work tirelessly to craft dishes that celebrate both tradition and
+                        innovation. We believe in sourcing the freshest, highest-quality ingredients to ensure every
+                        bite is packed with authentic flavors.</p>
+                    <p>Whether you're joining us for an intimate dinner, a family celebration, or ordering online, we
+                        promise to deliver an exceptional experience that will leave your taste buds delighted.</p>
+                </div>
+                <div class="md:w-1/2 animate-on-scroll">
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="aspect-square overflow-hidden rounded-lg">
+                            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80"
+                                alt="Elegant restaurant setting"
+                                class="w-full h-full object-cover transition-transform duration-500 hover:scale-105">
+                        </div>
+                        <div class="aspect-square overflow-hidden rounded-lg">
+                            <img src="https://images.unsplash.com/photo-1581349485608-9469926a8e5e?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&q=80"
+                                alt="Chef preparing food"
+                                class="w-full h-full object-cover transition-transform duration-500 hover:scale-105">
+                        </div>
+                        <div class="aspect-square overflow-hidden rounded-lg">
+                            <img src="https://images.unsplash.com/photo-1551632436-cbf8dd35adfa?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&q=80"
+                                alt="Signature dish"
+                                class="w-full h-full object-cover transition-transform duration-500 hover:scale-105">
+                        </div>
+                        <div class="aspect-square overflow-hidden rounded-lg">
+                            <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&q=80"
+                                alt="Happy customers"
+                                class="w-full h-full object-cover transition-transform duration-500 hover:scale-105">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="py-16 bg-gray-50 dark:bg-gray-900 transition-colors duration-300">
+        <div class="container">
+            <h2 class="section-title text-center mb-12">Why Choose Us</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white dark:bg-dark p-6 rounded-lg shadow-md animate-on-scroll">
+                    <div class="text-primary text-4xl mb-4">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Exquisite Cuisine</h3>
+                    <p>Our menu features a carefully curated selection of dishes that blend traditional recipes with
+                        modern culinary techniques.</p>
+                </div>
+                <div class="bg-white dark:bg-dark p-6 rounded-lg shadow-md animate-on-scroll">
+                    <div class="text-primary text-4xl mb-4">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Fresh Ingredients</h3>
+                    <p>We source only the freshest, highest-quality ingredients to ensure each dish delivers authentic
+                        and vibrant flavors.</p>
+                </div>
+                <div class="bg-white dark:bg-dark p-6 rounded-lg shadow-md animate-on-scroll">
+                    <div class="text-primary text-4xl mb-4">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Premium Experience</h3>
+                    <p>From our elegant ambiance to our attentive service, we're committed to providing a premium dining
+                        experience for every guest.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Popular Menu Items Preview -->
+    <section class="py-16 md:py-24">
+        <div class="container">
+            <div class="flex justify-between items-center mb-10">
+                <h2 class="section-title mb-0">The Handi Special Biryanis</h2>
+                <a href="menu.html" class="btn-secondary">Full Menu</a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8" id="special-dishes">
+                <!-- Special dishes will be loaded from JSON -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="py-16 bg-primary">
+        <div class="container text-center text-white">
+            <h2 class="font-display text-3xl md:text-4xl font-bold mb-4 shimmer">Ready to Experience Our Flavors?</h2>
+            <p class="text-lg mb-8 max-w-3xl mx-auto">Join us for an unforgettable dining experience or order online for
+                delivery to your doorstep.</p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <a href="order-online.html" class="btn bg-white text-primary hover:bg-opacity-90 gold-border">Order
+                    Online</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Preview -->
+    <section class="py-16 md:py-24">
+        <div class="container">
+            <h2 class="section-title text-center mb-12">What Our Customers Say</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white dark:bg-dark p-6 rounded-lg shadow-md animate-on-scroll">
+                    <div class="flex items-center mb-4">
+                        <div class="text-yellow-400 flex">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="mb-4 italic">"The Hyderabadi Biryani is absolutely delicious! The flavors are authentic
+                        and the portion size is generous. Definitely worth trying if you're a biryani lover."</p>
+                    <div class="font-medium">- Soibam R.</div>
+                </div>
+                <div class="bg-white dark:bg-dark p-6 rounded-lg shadow-md animate-on-scroll">
+                    <div class="flex items-center mb-4">
+                        <div class="text-yellow-400 flex">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="mb-4 italic">"Their Chicken 65 is excellent! Perfectly spiced and crispy. The delivery was
+                        prompt and the food was still hot when it arrived. Will order again!"</p>
+                    <div class="font-medium">- Moirangthem K.</div>
+                </div>
+                <div class="bg-white dark:bg-dark p-6 rounded-lg shadow-md animate-on-scroll">
+                    <div class="flex items-center mb-4">
+                        <div class="text-yellow-400 flex">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                    </div>
+                    <p class="mb-4 italic">"Great food at reasonable prices. The Joint Biryani is perfect for sharing.
+                        The spice level is just right for those who enjoy authentic flavors. Highly recommended!"</p>
+                    <div class="font-medium">- Laishram T.</div>
+                </div>
+            </div>
+            <div class="text-center mt-10">
+                <a href="https://www.google.com/search?client=mobilesearchapp&sca_esv=a2fccd0347a25b28&channel=iss&cs=0&hl=en_GB&rlz=1MDAPLA_en-GBIN1138IN1138&v=364.0.744893471&sxsrf=AHTn8zoO4rpzMungAVpYqlREOZl_GiiwHQ:1745413184586&q=The+Handi+Story&si=APYL9bs7Hg2KMLB-4tSoTdxuOx8BdRvHbByC_AuVpNyh0x2KzfHUvoXynakcWTk6_AirJw7TE5aTICWsL0BzBisW7l_aOcb38m6r0sSQf1z2GsUTKmZ_XXl1Qr-3kpzHzMy9LA9RMtnP&uds=ABqPDvxGYWKRi3ELHzWuBvEuYsaKy1JNc8hVxVUI_BZi-N6yna11eSGEdq2qe-3DvLjfJcL68SEh-EWnFY6CN28lP6_gsTyEv7uCqAOVvrA3XqN338fvxvI&sa=X&ved=2ahUKEwiL4Onmmu6MAxUpi2MGHeTtMFUQrrQLegQIHRAA&biw=360&bih=763&dpr=3#ebo=2"
+                    target="_blank" rel="noopener noreferrer" class="btn-secondary">Read More Reviews</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="container">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="font-display text-2xl font-bold text-primary mb-4">The <span class="gold-accent">Handi
+                            Story</span></h3>
+                    <p class="mb-4">Experience the finest Indian cuisine with our exceptional dining experience.</p>
+                    <div class="flex space-x-4">
+                        <a href="https://www.instagram.com/thehandistory.co?igsh=Z25xcmJ3YzV6YTRo" target="_blank"
+                            rel="noopener noreferrer" class="text-white hover:text-primary transition-colors">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://www.swiggy.com/direct/brand/583043?source=swiggy-direct&subSource=generic"
+                            target="_blank" rel="noopener noreferrer"
+                            class="text-white hover:text-primary transition-colors">
+                            <span class="font-bold text-sm">Swiggy</span>
+                        </a>
+                        <a href="https://link.zomato.com/xqzv/rshare?id=9603587630563a57" target="_blank"
+                            rel="noopener noreferrer" class="text-white hover:text-primary transition-colors">
+                            <span class="font-bold text-sm">Zomato</span>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="hover:text-primary transition-colors">Home</a></li>
+                        <li><a href="menu.html" class="hover:text-primary transition-colors">Menu</a></li>
+                        <li><a href="gallery.html" class="hover:text-primary transition-colors">Gallery</a></li>
+                        <li><a href="contact.html" class="hover:text-primary transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Opening Hours</h4>
+                    <ul class="space-y-2">
+                        <li>Monday - Friday: 11am - 10pm</li>
+                        <li>Saturday - Sunday: 10am - 11pm</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Contact Us</h4>
+                    <ul class="space-y-2">
+                        <li class="flex items-center">
+                            <i class="fas fa-map-marker-alt mr-2"></i>
+                            <span>RIMS Rd, Lalambung Makhong, Uripok, Imphal, Manipur - 795001</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-phone mr-2"></i>
+                            <span>+91 8118935984</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-envelope mr-2"></i>
+                            <span>thehandistory@gmail.com</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-10 pt-6 text-center text-sm">
+                <p>&copy; 2025 The Handi Story. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

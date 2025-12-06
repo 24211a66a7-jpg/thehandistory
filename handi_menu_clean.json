@@ -1,0 +1,208 @@
+[
+  {
+    "id": "paneer65",
+    "name": "Paneer 65",
+    "category": "Veg Starters",
+    "price": 279,
+    "tagline": "Explosion of flavours with Paneer 65",
+    "special": true
+  },
+  {
+    "id": "paneerChilli",
+    "name": "Paneer Chilli",
+    "category": "Veg Starters",
+    "price": 299,
+    "tagline": "Will set your taste buds on fire"
+  },
+  {
+    "id": "honeyChilliPotato",
+    "name": "Honey Chilli Potato",
+    "category": "Veg Starters",
+    "price": 249,
+    "tagline": "Sweet, spicy & crunchy"
+  },
+  {
+    "id": "gobiManchurian",
+    "name": "Gobi Manchurian",
+    "category": "Veg Starters",
+    "price": 189,
+    "tagline": "Crispy cauliflower, bold tangy sauce"
+  },
+  {
+    "id": "eggChilli",
+    "name": "Egg Chilli",
+    "category": "Non‑Veg Starters",
+    "price": 179,
+    "tagline": "A little spice, a lot of flavor"
+  },
+  {
+    "id": "chickenLollipop",
+    "name": "Chicken Lollipop",
+    "category": "Non‑Veg Starters",
+    "price": 249,
+    "tagline": "Crispy, spicy, irresistible",
+    "special": true
+  },
+  {
+    "id": "chickenChilli",
+    "name": "Chicken Chilli",
+    "category": "Non‑Veg Starters",
+    "price": 279,
+    "tagline": "Tender chicken, fiery kick"
+  },
+  {
+    "id": "chickenManchurian",
+    "name": "Chicken Manchurian",
+    "category": "Non‑Veg Starters",
+    "price": 269,
+    "tagline": "Crispy chicken, tangy sauce"
+  },
+  {
+    "id": "chicken65",
+    "name": "Chicken 65",
+    "category": "Non‑Veg Starters",
+    "price": 349,
+    "tagline": "Crispy, spicy, packed with flavor"
+  },
+  {
+    "id": "chickenPakora",
+    "name": "Chicken Pakora",
+    "category": "Non‑Veg Starters",
+    "price": 269,
+    "tagline": "Golden, spiced perfection"
+  },
+  {
+    "id": "gunturChicken",
+    "name": "Guntur Chicken",
+    "category": "Special Starters",
+    "price": 319,
+    "tagline": "Bold, spicy, flavorful",
+    "special": true
+  },
+  {
+    "id": "kothimeeraKodi",
+    "name": "Kothimeera Kodi Vepudu",
+    "category": "Special Starters",
+    "price": 349,
+    "tagline": "Burst of fresh coriander"
+  },
+  {
+    "id": "chickenFingers",
+    "name": "Chicken Fingers",
+    "category": "Special Starters",
+    "price": 179,
+    "tagline": "Crispy, crunchy, dip‑worthy"
+  },
+  {
+    "id": "rajahmundryChicken",
+    "name": "Rajahmundry Fried Chicken",
+    "category": "Special Starters",
+    "price": 319,
+    "tagline": "Regional crispy flair"
+  },
+  {
+    "id": "paneer65Biryani",
+    "name": "Paneer 65 Biryani",
+    "category": "Veg Biryanis",
+    "price": 279,
+    "tagline": "Crispy paneer in every bite"
+  },
+  {
+    "id": "vegBiryani",
+    "name": "Veg Biryani",
+    "category": "Veg Biryanis",
+    "price": 229,
+    "tagline": "Perfect spice & veggies"
+  },
+  {
+    "id": "eggBiryani",
+    "name": "Egg Biryani",
+    "category": "Veg Biryanis",
+    "price": 199,
+    "tagline": "Flavourful rice, egg twist"
+  },
+  {
+    "id": "chickenDumBiryani",
+    "name": "Chicken Dum Biryani",
+    "category": "Non‑Veg Biryanis",
+    "price": 249,
+    "tagline": "Slow‑cooked to perfection"
+  },
+  {
+    "id": "chicken65Biryani",
+    "name": "Chicken 65 Biryani",
+    "category": "Non‑Veg Biryanis",
+    "price": 269,
+    "tagline": "Spicy crispy meets aromatic biryani"
+  },
+  {
+    "id": "gunturChickenBiryani",
+    "name": "Guntur Chicken Biryani",
+    "category": "Non‑Veg Biryanis",
+    "price": 279,
+    "tagline": "Fiery flavorful punch"
+  },
+  {
+    "id": "jointBiryani",
+    "name": "Joint Biryani",
+    "category": "Non‑Veg Biryanis",
+    "price": 319,
+    "tagline": "Grand mix for sharing"
+  },
+  {
+    "id": "specialCombo",
+    "name": "Special Combo Biryani",
+    "category": "Handi Special",
+    "price": 279,
+    "tagline": "Dum + 65 flavoured combo"
+  },
+  {
+    "id": "bambooBiryani",
+    "name": "Bamboo Biryani",
+    "category": "Handi Special",
+    "price": 249,
+    "tagline": "Rice cooked in bamboo"
+  },
+  {
+    "id": "muttonBiryani",
+    "name": "Mutton Biryani",
+    "category": "Handi Special",
+    "price": 369,
+    "tagline": "Tender mutton, rich spices"
+  },
+  {
+    "id": "bahubaliThali",
+    "name": "Bahubali Thali Biryani",
+    "category": "Handi Special",
+    "price": 999,
+    "tagline": "Epic flavours"
+  },
+  {
+    "id": "doubleKaMeetha",
+    "name": "Double Ka Meetha",
+    "category": "Desserts",
+    "price": 80,
+    "tagline": "Classic Hyderabadi sweet treat"
+  },
+  {
+    "id": "vanillaIce",
+    "name": "Vanilla Ice Cream",
+    "category": "Desserts",
+    "price": 90,
+    "tagline": "Smooth and creamy vanilla delight"
+  },
+  {
+    "id": "chocolateIce",
+    "name": "Chocolate Ice Cream",
+    "category": "Desserts",
+    "price": 70,
+    "tagline": "Rich chocolate frozen treat"
+  },
+  {
+    "id": "butterscotchIce",
+    "name": "Butterscotch Ice Cream",
+    "category": "Desserts",
+    "price": 60,
+    "tagline": "Crunchy & creamy butterscotch"
+  }
+]
