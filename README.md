@@ -95,16 +95,8 @@ Why this project matters
 - Correctness & robustness: JSON fetch includes error handling and fallback UI; `IntersectionObserver` avoids costly scroll handlers.
 - Modularity: UI behaviors are centralized in `js/main.js`, keeping HTML declarative and easier to maintain.
 
-Resume-Ready Highlights
-- Built a responsive, multi-page static website using Tailwind CSS and vanilla JavaScript.
-- Implemented a data-driven menu loader that consumes local JSON to render menu cards dynamically.
-- Engineered accessible UI interactions: persistent dark mode, mobile-friendly navigation and smooth-scrolling category navigation.
-- Optimized runtime animations using `IntersectionObserver` to improve perceived performance.
-- Integrated third-party embeds and links (Google Maps, Swiggy, Zomato) for production-ready ordering and contact flows.
-
 Prerequisites (concise)
 - Node.js >= 14 (for running Tailwind CLI)
 - npm (latest LTS recommended)
 - No environment variables required for local static usage
 
-If you want, I can also add a minimal `start` script that serves the folder via a lightweight static server (e.g., `npx http-server`), and set the `LOCAL DEPLOYMENT` port accordingly.
